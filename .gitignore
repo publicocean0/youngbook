@@ -1,0 +1,5 @@
+strumenti/fonts/
+strumenti/pcgeos/
+__pycache__/
+*.pyc
+.DS_Store
